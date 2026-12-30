@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Website Menu Styles  </title>
+
+<style>
+body {
+font-family: Arial;
+}
+h2 {
+ text-align: center;
+}
+.box1 {
+ background-color: lavender;
+ padding: 10px;
+    border: 1px solid black;
+margin: 10px;
+}
+.box2 {
+    background-color: lightgreen;
+ padding: 10px;
+border: 1px solid black;
+margin: 10px;
+}
+.box3 {
+background-color: lightpink;
+    padding: 10px;
+ border: 1px solid black;
+margin: 10px;
+}.menu {
+ background-color: blue;
+color: white;
+ width: 120px;
+ height: 20px;
+    padding: 5px;
+margin: 2px;
+}
+.block {
+    display: block;
+}
+.inline {
+    display: inline;
+}
+.inlineblock {
+    display: inline-block;
+}
+p {
+    font-size: 10px;
+}
+</style>
+</head>
+<body>
+
+<h1>Website Menu Styles  </h1>
+        <div class="box1">
+<b>display: block</b><br><br>
+<span class="menu block">Home</span>
+<span class="menu block">About</span>
+<span class="menu block">Contact</span>
+<p>Menu items appear one below another.</p>
+</div>
+<div class="box2">
+<b>display: inline</b>
+<span class="menu inline">Home</span>
+<span class="menu inline">About</span>
+<span class="menu inline">Contact</span>
+<p>Items sit in one line. Width and height are ignored.</p>
+</div>
+<div class="box3">
+<b>display: inline-block</b><br><br>
+<span class="menu inlineblock">Home</span>
+<span class="menu inlineblock">About</span>
+<span class="menu inlineblock">Contact</span>
+<p>Items sit in one line with equal size.</p>
+</div>
+</body>
+</html>
